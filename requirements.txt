@@ -1,0 +1,5 @@
+python-telegram-bot==21.7
+cloudscraper
+beautifulsoup4
+requests
+python-dotenv
